@@ -3,7 +3,8 @@
   "dependencies": {
     "UiPath.IntegrationService.Activities": "1.26.0",
     "UiPath.System.Activities": "26.2.6",
-    "UiPath.WebAPI.Activities": "2.4.0"
+    "UiPath.WebAPI.Activities": "2.4.0",
+    "UiPath.Azure.Activities": "1.6.3"
   },
   "webServices": [],
   "entitiesStores": [],
