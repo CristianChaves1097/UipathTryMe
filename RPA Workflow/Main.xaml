@@ -1,31 +1,43 @@
 <Activity mc:Ignorable="sap sap2010" x:Class="Main"
  xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities"
+ xmlns:isactr="http://schemas.uipath.com/workflow/integration-service-activities/isactr"
  xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+ xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib"
  xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation"
  xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation"
  xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib"
+ xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib"
  xmlns:uaa="clr-namespace:UiPath.Azure.Activities;assembly=UiPath.Azure.Activities"
  xmlns:ui="http://schemas.uipath.com/workflow/activities"
  xmlns:uix="http://schemas.uipath.com/workflow/activities/uix"
+ xmlns:upa="clr-namespace:UiPath.Pipelines.Activities;assembly=UiPath.Pipelines.Activities"
  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <TextExpression.NamespacesForImplementation>
-    <scg:List x:TypeArguments="x:String" Capacity="34">
+    <scg:List x:TypeArguments="x:String" Capacity="42">
+      <x:String>UiPath.Pipelines.Activities.CustomTypes</x:String>
+      <x:String>System</x:String>
+      <x:String>UiPath.Pipelines.Activities</x:String>
+      <x:String>UiPath.Pipelines.Activities.BaseActivities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
       <x:String>System.Activities</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
       <x:String>UiPath.UIAutomationNext</x:String>
       <x:String>UiPath.Core</x:String>
       <x:String>System.Runtime.Serialization</x:String>
       <x:String>UiPath.UIAutomationNext.Enums</x:String>
-      <x:String>System</x:String>
       <x:String>UiPath.UIAutomationNext.Models</x:String>
       <x:String>UiPath.UIAutomationNext.Activities</x:String>
       <x:String>UiPath.Platform.ObjectLibrary</x:String>
       <x:String>UiPath.Platform.SyncObjects</x:String>
-      <x:String>UiPath.Shared.Activities</x:String>
-      <x:String>System.Collections.ObjectModel</x:String>
-      <x:String>System.Collections.Generic</x:String>
-      <x:String>System.Collections</x:String>
       <x:String>System.Activities.Statements</x:String>
-      <x:String>System.ComponentModel</x:String>
       <x:String>UiPath.UIAutomationNext.Contracts</x:String>
       <x:String>UiPath.Azure.Models</x:String>
       <x:String>UiPath.ConnectionClient</x:String>
@@ -70,6 +82,8 @@
       <AssemblyReference>System.ObjectModel</AssemblyReference>
       <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
       <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>UiPath.Pipelines.Activities</AssemblyReference>
     </scg:List>
   </TextExpression.ReferencesForImplementation>
   <Sequence sap:VirtualizedContainerService.HintSize="356,732" sap2010:WorkflowViewState.IdRef="Sequence_1">
@@ -94,6 +108,15 @@
         <uix:TargetApp Area="0, 0, 0, 0" Version="V3" />
       </uix:NApplicationCard.TargetApp>
     </uix:NApplicationCard>
+    <isactr:ConnectorPersistenceActivity ConnectionId="{x:Null}" Configuration="H4sIAAAAAAAAA1WQMW8CMQyF/4tnQLRDh9sKggqB1BsQS9XB5CyI7uJEiXNwRf3vdXqoKpPlL0/vPecGa0tdk5aeBS1ThOoGq55YRg7Vx+cENhzyA3jP8kC+J7D07qgGzdp2QnF1DZFSsp6hAigOSZAN1RjRkQpSCTroHCVPs/lsDsWFmYz4uKVBcbYB5TxFh1+epxc6Joq9NZRU+mrE9laG/RBIpW+k7a2pi2US0iwordCcqdl53+ZwwC5Tyf3ji+gv6rgRcndeR+swDpp+v7RG0+KJ/jd9fvmtukM+ZX1SRqz7nq6y6Lxpxx/5AeoXLF1aAQAA" DisplayName="Wait for an Event on Amazon Web Services and Resume" sap2010:WorkflowViewState.IdRef="ConnectorPersistenceActivity_1" UiPathActivityTypeId="62c84630-437b-36e9-8267-d5317cf16522">
+      <isactr:ConnectorPersistenceActivity.FieldObjects>
+        <sco:Collection x:TypeArguments="isactr:FieldObject" />
+      </isactr:ConnectorPersistenceActivity.FieldObjects>
+      <isactr:ConnectorPersistenceActivity.InboxId>
+        <InArgument x:TypeArguments="s:Nullable(s:Guid)" />
+      </isactr:ConnectorPersistenceActivity.InboxId>
+    </isactr:ConnectorPersistenceActivity>
+    <upa:DownloadPackage ContinueOnError="{x:Null}" Folder="{x:Null}" PackageName="{x:Null}" PackagePath="{x:Null}" PackageVersion="{x:Null}" Tenant="{x:Null}" DisplayName="Download Package" sap2010:WorkflowViewState.IdRef="DownloadPackage_1" IsLibrary="False" TimeoutMS="60000" />
     <uaa:AzureGetVirtualMachine ConnectionClient="{x:Null}" ConnectionId="{x:Null}" ResourceGroupName="{x:Null}" VirtualMachine="{x:Null}" VirtualMachineName="{x:Null}" DisplayName="Get VM" sap2010:WorkflowViewState.IdRef="AzureGetVirtualMachine_1" InsideScope="False" UseConnectionService="True" />
   </Sequence>
 </Activity>
