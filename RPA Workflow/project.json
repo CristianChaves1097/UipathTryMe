@@ -5,7 +5,8 @@
     "UiPath.System.Activities": "26.2.6",
     "UiPath.WebAPI.Activities": "2.4.0",
     "UiPath.Azure.Activities": "1.6.3",
-    "UiPath.UIAutomation.Activities": "25.10.31"
+    "UiPath.UIAutomation.Activities": "25.10.31",
+    "UiPath.Pipelines.Activities": "3.0.5"
   },
   "webServices": [],
   "entitiesStores": [],
