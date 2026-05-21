@@ -1,0 +1,10 @@
+{
+  "SolutionId": "3977b288-b9ea-42e9-8a9e-fb375b3030a4",
+  "Projects": [
+    {
+      "Id": "0aec2994-01bd-45ee-ba9a-3a72689425ec",
+      "Type": "Process",
+      "ProjectRelativePath": "RPA Workflow/project.uiproj"
+    }
+  ]
+}
